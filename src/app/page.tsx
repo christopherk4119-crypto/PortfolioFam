@@ -1,5 +1,6 @@
 import { SiteHeader } from "@/components/site/site-header";
 import { HeroSection } from "@/components/site/hero-section";
+import { SitePreviewSection } from "@/components/site/site-preview-section";
 import { ServicesSection } from "@/components/site/services-section";
 import { WorkSection } from "@/components/site/work-section";
 import { ProcessSection } from "@/components/site/process-section";
@@ -16,6 +17,7 @@ export default function Home() {
         <SiteHeader />
         <HeroSection />
       </div>
+      <SitePreviewSection />
       <ServicesSection />
       <WorkSection />
       <ProcessSection />
